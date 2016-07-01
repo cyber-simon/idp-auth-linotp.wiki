@@ -1,4 +1,11 @@
 Screenshots for example webpage
 
+[[img/bild1.jpg]]
 
+[[img/bild2.jpg]]
 
+[[img/bild3.jpg]]
+
+[[img/bild4.jpg]]
+
+[[img/bild5.jpg]]
